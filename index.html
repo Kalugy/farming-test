@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Clover Hollow</title>
+<meta name="claude:search" content="A cosy 3D farming game in the browser, in the spirit of classic farm-life sims. Grow crops and trees through four seasons, sell them at the market, upgrade a small cabin, buy more land, and explore a dungeon with monsters, ore and swords. Bright low-poly look, played with keyboard, mouse or touch.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body>
+<canvas id="view"></canvas><div id="hurt"></div>
+<main id="title"><h1>Clover Hollow</h1><p>A small cabin, a patch of dirt and all the time you need.</p><button id="start" disabled>Loading the valley</button></main>
+<section id="top"><button id="when" title="Open the calendar"><span id="date"></span><b id="clock"></b><span id="coins"></span></button><div id="goal"></div></section>
+<section id="vitals"><div id="hearts"></div><div id="energy"><i id="en"></i><span id="entext"></span></div><div id="btns"><button id="editb" hidden>Edit house</button><button id="bagb">Bag</button><button id="menub">Menu</button></div></section>
+<section id="edit" aria-label="Edit house" hidden></section>
+<aside id="plant" aria-label="Plant details" hidden></aside>
+<div id="toasts" aria-live="polite"></div>
+<footer><button id="prompt" hidden></button><div id="seeds"></div><div id="bar"></div></footer>
+<div id="joy"><i id="knob"></i></div><button id="act">Use</button>
+<div id="panel" hidden></div><div id="fade"></div>
+<script type="module" src="js/main.js"></script>
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "clover-hollow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A chill 3D farming game made with Three.js",
+  "scripts": { "start": "npx serve -l 5173 ." }
+}
